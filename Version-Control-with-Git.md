@@ -1,4 +1,4 @@
-# Using Git
+## Using Git
 For this class, you will be working in groups on software development projects involving data acquisition and data analysis. Group work of this nature will be done using a shared git repository that everybody can access and that you and your partners can use to collaborate. To get familiar with git and gitHub, you should work through the [Version Control with Git](http://swcarpentry.github.io/git-novice/) lessons and exercises found through Software Carpentry. Specifically, you will be expected to be comfortable with the concepts discussed in lessons 1-9, and these key points:
 1. [Automated Version Control](http://swcarpentry.github.io/git-novice/01-basics/index.html)
    * Version control is like an unlimited ‘undo’.
