@@ -7,8 +7,8 @@ To build familiarity with Python and programming more generally, we will spend s
 1. [Variables and Assignment](http://swcarpentry.github.io/python-novice-gapminder/02-variables/index.html)
 2. [Data Types and Type Conversion](http://swcarpentry.github.io/python-novice-gapminder/03-types-conversion/index.html)
 3. [Built-in Functions and Help](http://swcarpentry.github.io/python-novice-gapminder/04-built-in/index.html)
-4. [Repeating Actions with Loops](http://swcarpentry.github.io/python-novice-inflammation/02-loop/index.html)
-5. [Storing Multiple Values in Lists](http://swcarpentry.github.io/python-novice-inflammation/03-lists/index.html)
+4. [Lists](http://swcarpentry.github.io/python-novice-gapminder/11-lists/index.html)
+5. [For Loops](http://swcarpentry.github.io/python-novice-gapminder/12-for-loops/index.html)
 6. [Conditionals](http://swcarpentry.github.io/python-novice-inflammation/05-cond/index.html)
 7. [Variable Scope](http://swcarpentry.github.io/python-novice-gapminder/15-scope/index.html)
 8. [Creating Functions](http://swcarpentry.github.io/python-novice-inflammation/06-func/index.html)
@@ -19,8 +19,8 @@ To build familiarity with Python and programming more generally, we will spend s
 13. [Pandas DataFrames](http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/index.html)
 
 Extra's that revisit concepts covered above:
-1. [Lists Review](http://swcarpentry.github.io/python-novice-gapminder/11-lists/index.html)
-2. [For Loops Review](http://swcarpentry.github.io/python-novice-gapminder/12-for-loops/index.html)
+1. [For Loops review](http://swcarpentry.github.io/python-novice-inflammation/02-loop/index.html)
+2. [Lists review](http://swcarpentry.github.io/python-novice-inflammation/03-lists/index.html)
 3. [Plotting Review](http://swcarpentry.github.io/python-novice-gapminder/09-plotting/index.html)
 4. [Multiple Data Sets Review](http://swcarpentry.github.io/python-novice-gapminder/13-looping-data-sets/index.html)
 5. [Making Functions Review](http://swcarpentry.github.io/python-novice-gapminder/14-writing-functions/index.html)
