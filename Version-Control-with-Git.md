@@ -1,3 +1,8 @@
+#### Table of Contents
+* [Using Git](#git)
+* [Branches and Workflow](#branches)
+
+<a name="git"></a>
 ## Using Git
 For this class, you will be working in groups on software development projects involving data acquisition and data analysis. Group work of this nature will be done using a shared git repository that everybody can access and that you and your partners can use to collaborate. To get familiar with git and gitHub, you should work through the [Version Control with Git](http://swcarpentry.github.io/git-novice/) lessons and exercises found through Software Carpentry. Specifically, you will be expected to be comfortable with the concepts discussed in lessons 1-9, and these key points:
 1. [Automated Version Control](http://swcarpentry.github.io/git-novice/01-basics/index.html)
@@ -33,7 +38,7 @@ For this class, you will be working in groups on software development projects i
 
 I have highlighted the key takeaways from these lessons, but unless you would feel comfortable explaining to somebody new to git what these key points are actually getting at and provide examples, I would encourage you to work through the full lesson. You will not be tested on this information, but it will come up frequently during the course of your work for this course. Git is a powerful tool when used correctly, but it can be difficult to master, and one can easily find themselves struggling to make git work for them if they do not approach it with a healthy respect for the need to take the appropriate set of steps for what is trying to be accomplished. For this reason, it is not enough to simply use git and GitHub, but also to establish a procedure for how we use these tools collaboratively - a [workflow](https://en.wikipedia.org/wiki/Workflow). 
 
-
+<a name="branches"></a>
 ## Branches and Workflow
 When using any version control tool, a major component of making that tool work optimally is establishing a structure to how you and your collaborators will maintain and connect your work through your shared central repository. The main issue with any collaboration like this is how to appropriately combined changes made to a project (document, codebase, etc.) by multiple parties. When using git, [Branching](https://git-scm.com/book/en/v1/Git-Branching) provides the basis for how we establish our workflow. We will be using what is called the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow), which facilitates seamless integration of new features to a codebase in a collaborative way - allowing discussion of changes and updates to code prior to acceptance of those changes - and the easiest path to keeping your local repository from getting out of line with the central repository in difficult to resolve ways.
 
