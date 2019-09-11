@@ -1,6 +1,7 @@
 #### Table of Contents
 * [Using Git](#git)
 * [Branches and Workflow](#branches)
+* [New Branches](#newbranches)
 
 <a name="git"></a>
 ## Using Git
@@ -77,3 +78,38 @@ git pull
 git checkout <my-feature>
 git merge master
 ```
+<a name="branches"></a>
+## New Branches
+When starting a new feature branch. Make sure you are currently on the master branch before creating the new branch. This is so that your new branch does not pick up any changes you have made in any other feature branches, but starts fresh. The only situation where you would not do this is if you intentionally want to create a new feature branch that builds off of work from another branch, you should not do this unless you feel extremely confident with how git versioning and merging works.
+So please follow these steps:
+First, check your current branch (`git branch`) and status (`git status`). If you are not on the master branch and your current branch is not clean, you will get messages like:
+```
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+```
+or
+```
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+```
+Please add (`git add <file>`) and commit (`git commit -m "my comment"`) those changes before moving on.
+
+If `git status` returns:
+```
+On branch <current-branch>
+Your branch is ahead of 'origin/<current-branch>' by 1 commit.
+  (use "git push" to publish your local commits)
+```
+You can push your changes to GitHub (`git push`) before continuing, but it is not necessary.
+
+Once `git status` returns:
+```
+nothing to commit, working directory clean
+```
+
+you are ready to continue on to creating your new feature branch as follows:
+```
+git checkout master
+git checkout -b <my-feature>
+```
+You can now proceed with your new work without interferring with any work being done on your other branches.
