@@ -78,7 +78,7 @@ git pull
 git checkout <my-feature>
 git merge master
 ```
-<a name="branches"></a>
+<a name="#newbranches"></a>
 ## New Branches
 When starting a new feature branch. Make sure you are currently on the master branch before creating the new branch. This is so that your new branch does not pick up any changes you have made in any other feature branches, but starts fresh. The only situation where you would not do this is if you intentionally want to create a new feature branch that builds off of work from another branch, you should not do this unless you feel extremely confident with how git versioning and merging works.
 So please follow these steps:
