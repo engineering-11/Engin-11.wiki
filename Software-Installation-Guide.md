@@ -137,10 +137,10 @@ This is all an issue with your **`PATH`**. Review:
 The Git Bash terminal installed with `git` will have the location of the git executable automatically added to the `PATH` environment variable in that shell environment. Conversely, the Anaconda prompt will automatically add the location for the `conda` and `python` packages to the `PATH` environment variable in that shell environment. However, unless you were sure to tell the system to add these to your `PATH` during installation, they won't know about each other.
 
 There are a few ways to address these issues directly for the local environment in your terminal app, but this issue can be resolved globally adding to the `PATH` as described [here](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/):
-1. Determine the path you would like to add.
+1. Determine the path(s) you would like to add.
    1. Anaconda: go to the Anaconda prompt and type `where python`; Git: open Git Bash and type `which git`
    2. In the case of Anaconda, you should get something like `C:\Users\jsmith\Anaconda3\python.exe`
-   3. You should then add these three paths to your `PATH`, replacing `C:\Users\jsmith\Anaconda3\` with what was returned in the previous step in your case:
+   3. There will be three related paths you want to add to your `PATH` - replacing `C:\Users\jsmith\Anaconda3\` with what was returned in the previous step in your case:
       * `C:\Users\jsmith\Anaconda3\`
       * `C:\Users\jsmith\Anaconda3\Scripts`
       * `C:\Users\jsmith\Anaconda3\Library\bin`
