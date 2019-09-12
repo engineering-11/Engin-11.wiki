@@ -140,7 +140,7 @@ There are a few ways to address these issues directly for the local environment 
 1. Determine the path you would like to add.
    1. Anaconda: go to the Anaconda prompt and type `where python`; Git: open Git Bash and type `which git`
    2. In the case of Anaconda, you should get something like `C:\Users\jsmith\Anaconda3\python.exe`
-   3. In this example, you should then add these three paths to your `PATH`:
+   3. You should then add these three paths to your `PATH`, replacing `C:\Users\jsmith\Anaconda3\` with what was returned in the previous step in your case:
       * `C:\Users\jsmith\Anaconda3\`
       * `C:\Users\jsmith\Anaconda3\Scripts`
       * `C:\Users\jsmith\Anaconda3\Library\bin`
