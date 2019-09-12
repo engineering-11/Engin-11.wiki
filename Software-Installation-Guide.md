@@ -138,9 +138,9 @@ The Git Bash terminal installed with `git` will have the location of the git exe
 
 There are a few ways to address these issues directly for the local environment in your terminal app, but this issue can be resolved globally adding to the `PATH` as described [here](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/):
 1. Determine the path you would like to add.
-   a. Anaconda: go to the Anaconda prompt and type `where python`; Git: open Git Bash and type `which git`
-   b. In the case of Anaconda, you should get something like `C:\Users\jsmith\Anaconda3\python.exe`
-   c. In this example, you should then add these three paths to your `PATH`:
+   1. Anaconda: go to the Anaconda prompt and type `where python`; Git: open Git Bash and type `which git`
+   2. In the case of Anaconda, you should get something like `C:\Users\jsmith\Anaconda3\python.exe`
+   3. In this example, you should then add these three paths to your `PATH`:
       * `C:\Users\jsmith\Anaconda3\`
       * `C:\Users\jsmith\Anaconda3\Scripts`
       * `C:\Users\jsmith\Anaconda3\Library\bin`
