@@ -137,20 +137,20 @@ This is all an issue with your **`PATH`**. Review:
 The Git Bash terminal installed with `git` will have the location of the git executable automatically added to the `PATH` environment variable in that shell environment. Conversely, the Anaconda prompt will automatically add the location for the `conda` and `python` packages to the `PATH` environment variable in that shell environment. However, unless you were sure to tell the system to add these to your `PATH` during installation, they won't know about each other.
 
 There are a few ways to address these issues directly for the local environment in your terminal app, but this issue can be resolved globally adding to the `PATH` as described [here](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/):
-0. Determine the path you would like to add.
+1. Determine the path you would like to add.
    a. Anaconda: go to the Anaconda prompt and type `where python`; Git: open Git Bash and type `which git`
    b. In the case of Anaconda, you should get something like `C:\Users\jsmith\Anaconda3\python.exe`
    c. In this example, you should then add these three paths to your `PATH`:
       * `C:\Users\jsmith\Anaconda3\`
       * `C:\Users\jsmith\Anaconda3\Scripts`
       * `C:\Users\jsmith\Anaconda3\Library\bin`
-1. Open the **_Start_** menu and search for `env`. Choose **"Edit the system environment variables"**.
-2. Click the **_Environment Variables_** button near the bottom of the _System Properties_ pop-up window.
-3. Under the _System Variables_ section (the lower half), find the row with _Path_ in the first column and click **_Edit..._**.
-4. The _Edit environment variable_ window will appear. You can click **_New_** and type in the new path you want to add. From this screen, you can also edit or reorder the paths. You may want to move your new path to the top of this list. Do this for each of the paths listed above.
-5. Dismiss all of the dialogs by choosing **OK**.
-6. You will need to restart any apps you want to pick up the new `PATH`, rebooting your computer will ensure that all apps pick up the change.
-7. You can now check your `PATH` in the command or Anaconda prompt with `echo %PATH%` or in Power Shell with `$env:path` or in your Bash Shell with `echo $PATH`
+2. Open the **_Start_** menu and search for `env`. Choose **"Edit the system environment variables"**.
+3. Click the **_Environment Variables_** button near the bottom of the _System Properties_ pop-up window.
+4. Under the _System Variables_ section (the lower half), find the row with _Path_ in the first column and click **_Edit..._**.
+5. The _Edit environment variable_ window will appear. You can click **_New_** and type in the new path you want to add. From this screen, you can also edit or reorder the paths. You may want to move your new path to the top of this list. Do this for each of the paths listed above.
+6. Dismiss all of the dialogs by choosing **OK**.
+7. You will need to restart any apps you want to pick up the new `PATH`, rebooting your computer will ensure that all apps pick up the change.
+8. You can now check your `PATH` in the command or Anaconda prompt with `echo %PATH%` or in Power Shell with `$env:path` or in your Bash Shell with `echo $PATH`
 
 In macOS a similar issue can come up, though it is unlikely, with the location of the Anaconda/Python installation not getting added to your bash `PATH` environment variable. This shouldn't be an issue for Git as it gets installed in `/usr/local/git`, and places a symlink into `/usr/local/bin`, which should already be in your `PATH`. If this is somehow not the case, these instructions would apply for Git as well, adding `/usr/local/git` to your `PATH`.  
 
