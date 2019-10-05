@@ -2,6 +2,7 @@
 * [Using Git](#git)
 * [Branches and Workflow](#branches)
 * [New Branches](#newbranches)
+* [Tracking New Work](#newwork)
 
 <a name="git"></a>
 ## Using Git
@@ -56,7 +57,7 @@ git commit -m "<your comment>"
 ```
    * At some point, you should push that branch to the central repository (on GitHub in our case) to share with your team and your instructors. NOTE: subsequent pushes of additional changes can be done without specifying the remote branch.
 ```
-git push -u origin <my-feature>
+git push -u origin <my-feature-branch>
 ```
    * Once you are ready to merge your feature into the `master` branch, or to get feedback from collaborators about how to finalize your work, you should [create a pull request](https://help.github.com/en/articles/creating-a-pull-request) through GitHub. 
    * You can get feedback and continue to make additional changes that you `commit` and `push` to your feature branch prior to the pull request being accepted and merged into `master`.
@@ -66,7 +67,7 @@ git push -u origin <my-feature>
 git checkout master
 git pull
 ```
-   * NOTE: there are other ways to do this that you will see come up a lot, such as simply merging your feature branch into your local master branch, but this will get your master branch out of sync with the central repository master branch, requiring you to rebase to get things back in line, and can get tedious. We strongly recommend that you **do not** update your local master in any way other than pulling from the central repository, and do all development on feature branches.
+   * NOTE: there are other ways to do this that you will see come up a lot, such as simply merging your feature branch into your local master branch, but this will get your master branch out of sync with the central repository master branch, requiring you to rebase to get things back in line, and can get tedious. We strongly recommend that you **do not** update your local master in any way other than pulling from the central repository and do all development on feature branches.
    * You should delete the feature branch once it has been fully merged into `master`, as you no longer need it.
 ```
 git branch -d <my-feature>
@@ -112,4 +113,31 @@ you are ready to continue on to creating your new feature branch as follows:
 git checkout master
 git checkout -b <my-feature>
 ```
-You can now proceed with your new work without interferring with any work being done on your other branches.
+You can now proceed with your new work without interfering with any work being done on your other branches.
+
+<a name="newwork"></a>
+## Tracking New Work
+For simplicity, I will give here the most basic steps to take when you want your repository to include new files, or to pick up modifications to existing files:
+
+```
+git add <your-file>
+git commit -m "your commit comment"
+git push
+```
+
+You should make sure you are in the appropriate work area using `pwd`, or by going to your git repository folder by default: `cd <path-to-repository>`. For example, if I am in my `HOME` directory and want to go to the Engineering 11 `Activities` repository, which I have cloned locally from my `HOME` directory, I would type:
+```
+cd Activities
+```
+or
+```
+cd ~/Activities
+```
+
+You should also verify that you are on the appropriate git branch with `git branch`. If you are, for example, on the `master` branch, but also have a `dev` branch available, this would return:
+```
+  dev
+* master
+```
+
+As a final reminder, you can use `git status` to check what files you have to add and/or commit and how many commits you are ahead or behind your remote repository - which is the indication that you need to execute a `git push` or `git pull` respectively.
