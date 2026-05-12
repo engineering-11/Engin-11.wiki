@@ -18,7 +18,7 @@ git clone https://gitlab.com/radwatch/dosenet-mapping.git
 
 [gitlab.com/alihanks/cape_mca](https://gitlab.com/alihanks/cape_mca)
 
-[Brief description — what cape_mca is and how it fits in the course.]
+Driver and basic data acquisition script for the capeMCA CsI spectrometer. Provides the sensor interface class for the detector — the spectrometer counterpart to the Adafruit CircuitPython driver libraries listed below.
 
 ```
 git clone https://gitlab.com/alihanks/cape_mca.git
